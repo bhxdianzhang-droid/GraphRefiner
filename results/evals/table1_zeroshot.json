@@ -1,0 +1,458 @@
+{
+  "encoder": "checkpoints/intfloat__e5-base-v2",
+  "complementary_encoder": "checkpoints/BAAI__bge-base-en-v1.5",
+  "pretrain_meta": {
+    "final_contrastive_loss": 3.3699,
+    "epochs": 35,
+    "sources": [
+      "pubmed",
+      "arxiv"
+    ],
+    "llm_source_summaries": 120
+  },
+  "datasets": {
+    "cora": {
+      "GraphMAE": {
+        "full_test_acc": 29.52,
+        "mean": 29.01,
+        "std": 0.93,
+        "per_seed": [
+          30.48,
+          27.94,
+          28.18,
+          28.87,
+          29.56
+        ]
+      },
+      "Frozen Text Encoder": {
+        "full_test_acc": 67.71,
+        "mean": 66.79,
+        "std": 0.93,
+        "per_seed": [
+          66.05,
+          66.28,
+          66.28,
+          66.74,
+          68.59
+        ]
+      },
+      "GraphCLIP": {
+        "full_test_acc": 71.03,
+        "mean": 70.16,
+        "std": 0.72,
+        "per_seed": [
+          68.82,
+          70.67,
+          69.98,
+          70.67,
+          70.67
+        ]
+      },
+      "Neighborhood Propagation": {
+        "full_test_acc": 74.72,
+        "mean": 73.72,
+        "std": 0.75,
+        "per_seed": [
+          72.29,
+          74.36,
+          74.13,
+          74.13,
+          73.67
+        ]
+      },
+      "GraphRefiner": {
+        "full_test_acc": 75.65,
+        "mean": 75.7,
+        "std": 0.79,
+        "per_seed": [
+          74.36,
+          75.98,
+          75.29,
+          76.44,
+          76.44
+        ]
+      },
+      "DeepSeek-V4.1-Flash (Direct LLM)": {
+        "subset_n": 80,
+        "mean": 85.0,
+        "std": 0.0
+      },
+      "_meta": {
+        "num_test_nodes": 542,
+        "estimated_homophily": 0.2408,
+        "elapsed_sec": 6.0,
+        "refiner_meta": {
+          "inference_time_sec": 0.5456,
+          "mean_rho": 0.7432,
+          "mean_dom_ratio": 0.2568,
+          "estimated_homophily": 0.2437,
+          "anchor_meta": {
+            "anchors_queried": 180,
+            "anchor_test_overlap": 0,
+            "mean_llm_conf": 0.822,
+            "structural_agreement": 0.822,
+            "consistency_gate": 1.0,
+            "classes_covered": 7
+          }
+        }
+      }
+    },
+    "citeseer": {
+      "GraphMAE": {
+        "full_test_acc": 15.35,
+        "mean": 15.11,
+        "std": 0.28,
+        "per_seed": [
+          15.01,
+          15.01,
+          14.72,
+          15.55,
+          15.25
+        ]
+      },
+      "Frozen Text Encoder": {
+        "full_test_acc": 63.21,
+        "mean": 63.2,
+        "std": 0.54,
+        "per_seed": [
+          62.43,
+          64.08,
+          63.26,
+          62.96,
+          63.26
+        ]
+      },
+      "GraphCLIP": {
+        "full_test_acc": 65.9,
+        "mean": 66.1,
+        "std": 0.51,
+        "per_seed": [
+          65.45,
+          67.01,
+          65.89,
+          66.18,
+          65.98
+        ]
+      },
+      "Neighborhood Propagation": {
+        "full_test_acc": 66.8,
+        "mean": 67.03,
+        "std": 0.64,
+        "per_seed": [
+          66.28,
+          68.03,
+          66.42,
+          67.3,
+          67.11
+        ]
+      },
+      "GraphRefiner": {
+        "full_test_acc": 68.36,
+        "mean": 68.56,
+        "std": 0.3,
+        "per_seed": [
+          68.18,
+          69.05,
+          68.42,
+          68.42,
+          68.71
+        ]
+      },
+      "DeepSeek-V4.1-Flash (Direct LLM)": {
+        "subset_n": 80,
+        "mean": 61.25,
+        "std": 0.0
+      },
+      "_meta": {
+        "num_test_nodes": 2566,
+        "estimated_homophily": 0.2997,
+        "elapsed_sec": 3.8,
+        "refiner_meta": {
+          "inference_time_sec": 0.2231,
+          "mean_rho": 0.7424,
+          "mean_dom_ratio": 0.2576,
+          "estimated_homophily": 0.3059,
+          "anchor_meta": {
+            "anchors_queried": 180,
+            "anchor_test_overlap": 0,
+            "mean_llm_conf": 0.781,
+            "structural_agreement": 0.883,
+            "consistency_gate": 1.0,
+            "classes_covered": 6
+          }
+        }
+      }
+    },
+    "wikics": {
+      "GraphMAE": {
+        "full_test_acc": 11.79,
+        "mean": 11.63,
+        "std": 0.34,
+        "per_seed": [
+          11.49,
+          11.11,
+          12.13,
+          11.81,
+          11.65
+        ]
+      },
+      "Frozen Text Encoder": {
+        "full_test_acc": 53.82,
+        "mean": 53.87,
+        "std": 0.54,
+        "per_seed": [
+          53.74,
+          53.04,
+          54.54,
+          54.38,
+          53.63
+        ]
+      },
+      "GraphCLIP": {
+        "full_test_acc": 61.73,
+        "mean": 61.71,
+        "std": 0.39,
+        "per_seed": [
+          61.81,
+          60.95,
+          61.97,
+          62.02,
+          61.81
+        ]
+      },
+      "Neighborhood Propagation": {
+        "full_test_acc": 58.27,
+        "mean": 58.53,
+        "std": 0.61,
+        "per_seed": [
+          58.71,
+          57.85,
+          59.46,
+          58.76,
+          57.85
+        ]
+      },
+      "GraphRefiner": {
+        "full_test_acc": 76.55,
+        "mean": 76.62,
+        "std": 0.28,
+        "per_seed": [
+          77.03,
+          76.18,
+          76.76,
+          76.66,
+          76.5
+        ]
+      },
+      "DeepSeek-V4.1-Flash (Direct LLM)": {
+        "subset_n": 80,
+        "mean": 75.0,
+        "std": 0.0
+      },
+      "_meta": {
+        "num_test_nodes": 2341,
+        "estimated_homophily": 0.2048,
+        "elapsed_sec": 27.1,
+        "refiner_meta": {
+          "inference_time_sec": 0.5421,
+          "mean_rho": 0.7537,
+          "mean_dom_ratio": 0.2463,
+          "estimated_homophily": 0.2074,
+          "anchor_meta": {
+            "anchors_queried": 180,
+            "anchor_test_overlap": 0,
+            "mean_llm_conf": 0.82,
+            "structural_agreement": 0.828,
+            "consistency_gate": 1.0,
+            "classes_covered": 10
+          }
+        }
+      }
+    },
+    "instagram": {
+      "GraphMAE": {
+        "full_test_acc": 63.57,
+        "mean": 63.68,
+        "std": 0.03,
+        "per_seed": [
+          63.69,
+          63.73,
+          63.68,
+          63.65,
+          63.65
+        ]
+      },
+      "Frozen Text Encoder": {
+        "full_test_acc": 63.04,
+        "mean": 63.15,
+        "std": 0.09,
+        "per_seed": [
+          63.03,
+          63.25,
+          63.17,
+          63.09,
+          63.24
+        ]
+      },
+      "GraphCLIP": {
+        "full_test_acc": 63.26,
+        "mean": 63.32,
+        "std": 0.06,
+        "per_seed": [
+          63.27,
+          63.43,
+          63.27,
+          63.33,
+          63.32
+        ]
+      },
+      "Neighborhood Propagation": {
+        "full_test_acc": 63.46,
+        "mean": 63.55,
+        "std": 0.06,
+        "per_seed": [
+          63.58,
+          63.65,
+          63.51,
+          63.47,
+          63.51
+        ]
+      },
+      "GraphRefiner": {
+        "full_test_acc": 64.19,
+        "mean": 64.26,
+        "std": 0.22,
+        "per_seed": [
+          64.54,
+          64.45,
+          64.28,
+          64.05,
+          63.99
+        ]
+      },
+      "DeepSeek-V4.1-Flash (Direct LLM)": {
+        "subset_n": 80,
+        "mean": 62.5,
+        "std": 0.0
+      },
+      "_meta": {
+        "num_test_nodes": 9089,
+        "estimated_homophily": 0.1274,
+        "elapsed_sec": 29.2,
+        "refiner_meta": {
+          "inference_time_sec": 0.2823,
+          "mean_rho": 0.8525,
+          "mean_dom_ratio": 0.1475,
+          "estimated_homophily": 0.127,
+          "anchor_meta": {
+            "anchors_queried": 180,
+            "anchor_test_overlap": 0,
+            "mean_llm_conf": 0.754,
+            "structural_agreement": 0.739,
+            "consistency_gate": 1.0,
+            "classes_covered": 2
+          }
+        }
+      }
+    },
+    "ele-photo": {
+      "GraphMAE": {
+        "full_test_acc": 4.75,
+        "mean": 4.68,
+        "std": 0.07,
+        "per_seed": [
+          4.74,
+          4.67,
+          4.78,
+          4.64,
+          4.59
+        ]
+      },
+      "Frozen Text Encoder": {
+        "full_test_acc": 41.05,
+        "mean": 41.04,
+        "std": 0.25,
+        "per_seed": [
+          40.99,
+          41.37,
+          41.23,
+          41.01,
+          40.63
+        ]
+      },
+      "GraphCLIP": {
+        "full_test_acc": 56.2,
+        "mean": 56.07,
+        "std": 0.24,
+        "per_seed": [
+          56.46,
+          56.19,
+          56.04,
+          55.79,
+          55.89
+        ]
+      },
+      "Neighborhood Propagation": {
+        "full_test_acc": 47.53,
+        "mean": 47.45,
+        "std": 0.16,
+        "per_seed": [
+          47.42,
+          47.6,
+          47.52,
+          47.57,
+          47.16
+        ]
+      },
+      "GraphRefiner": {
+        "full_test_acc": 69.4,
+        "mean": 69.33,
+        "std": 0.24,
+        "per_seed": [
+          69.17,
+          69.66,
+          69.58,
+          69.23,
+          69.04
+        ]
+      },
+      "DeepSeek-V4.1-Flash (Direct LLM)": {
+        "subset_n": 80,
+        "mean": 72.5,
+        "std": 0.0
+      },
+      "_meta": {
+        "num_test_nodes": 9673,
+        "estimated_homophily": 0.1648,
+        "elapsed_sec": 39.7,
+        "refiner_meta": {
+          "inference_time_sec": 0.8965,
+          "mean_rho": 0.7899,
+          "mean_dom_ratio": 0.2101,
+          "estimated_homophily": 0.1665,
+          "anchor_meta": {
+            "anchors_queried": 180,
+            "anchor_test_overlap": 0,
+            "mean_llm_conf": 0.872,
+            "structural_agreement": 0.772,
+            "consistency_gate": 1.0,
+            "classes_covered": 12
+          }
+        }
+      }
+    }
+  },
+  "macro_avg_full_test_acc": {
+    "GraphMAE": 25.0,
+    "Frozen Text Encoder": 57.77,
+    "GraphCLIP": 63.62,
+    "Neighborhood Propagation": 62.16,
+    "GraphRefiner": 70.83
+  },
+  "llm_usage": {
+    "requests": 260,
+    "cache_hits": 1077,
+    "prompt_tokens": 106704,
+    "completion_tokens": 3915
+  }
+}

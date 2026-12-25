@@ -1,0 +1,26 @@
+{
+  "arxiv+cora->pubmed": {
+    "GraphCLIP": 83.95,
+    "GraphRefiner": 85.45,
+    "gain_over_base": 1.5,
+    "num_test_nodes": 3944
+  },
+  "arxiv+cora->arxiv": {
+    "GraphCLIP": 41.63,
+    "GraphRefiner": 66.86,
+    "gain_over_base": 25.23,
+    "num_test_nodes": 48603
+  },
+  "arxiv+pubmed->cora": {
+    "GraphCLIP": 72.14,
+    "GraphRefiner": 76.38,
+    "gain_over_base": 4.24,
+    "num_test_nodes": 542
+  },
+  "arxiv+pubmed->arxiv": {
+    "GraphCLIP": 40.69,
+    "GraphRefiner": 67.35,
+    "gain_over_base": 26.66,
+    "num_test_nodes": 48603
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "cora": {
+    "GraphCLIP": {
+      "0-shot": {
+        "mean": 93.69,
+        "std": 0.38
+      },
+      "1-shot": {
+        "mean": 93.69,
+        "std": 0.38
+      },
+      "3-shot": {
+        "mean": 93.69,
+        "std": 0.38
+      },
+      "5-shot": {
+        "mean": 93.69,
+        "std": 0.38
+      }
+    },
+    "GraphRefiner": {
+      "0-shot": {
+        "mean": 94.01,
+        "std": 0.41
+      },
+      "1-shot": {
+        "mean": 94.06,
+        "std": 0.43
+      },
+      "3-shot": {
+        "mean": 94.06,
+        "std": 0.43
+      },
+      "5-shot": {
+        "mean": 94.06,
+        "std": 0.44
+      }
+    },
+    "_meta": {
+      "full_graph_nodes": 2708,
+      "evaluated_nodes": 2708,
+      "subgraph_sampled": false,
+      "elapsed_sec": 10.1
+    }
+  },
+  "pubmed": {
+    "GraphCLIP": {
+      "0-shot": {
+        "mean": 95.21,
+        "std": 0.24
+      },
+      "1-shot": {
+        "mean": 95.21,
+        "std": 0.24
+      },
+      "3-shot": {
+        "mean": 95.21,
+        "std": 0.24
+      },
+      "5-shot": {
+        "mean": 95.21,
+        "std": 0.24
+      }
+    },
+    "GraphRefiner": {
+      "0-shot": {
+        "mean": 95.27,
+        "std": 0.27
+      },
+      "1-shot": {
+        "mean": 95.29,
+        "std": 0.27
+      },
+      "3-shot": {
+        "mean": 95.29,
+        "std": 0.27
+      },
+      "5-shot": {
+        "mean": 95.29,
+        "std": 0.27
+      }
+    },
+    "_meta": {
+      "full_graph_nodes": 19717,
+      "evaluated_nodes": 19717,
+      "subgraph_sampled": false,
+      "elapsed_sec": 15.2
+    }
+  },
+  "children": {
+    "GraphCLIP": {
+      "0-shot": {
+        "mean": 94.73,
+        "std": 0.65
+      },
+      "1-shot": {
+        "mean": 94.73,
+        "std": 0.65
+      },
+      "3-shot": {
+        "mean": 94.73,
+        "std": 0.65
+      },
+      "5-shot": {
+        "mean": 94.73,
+        "std": 0.65
+      }
+    },
+    "GraphRefiner": {
+      "0-shot": {
+        "mean": 96.15,
+        "std": 0.5
+      },
+      "1-shot": {
+        "mean": 96.5,
+        "std": 0.45
+      },
+      "3-shot": {
+        "mean": 96.46,
+        "std": 0.45
+      },
+      "5-shot": {
+        "mean": 96.49,
+        "std": 0.46
+      }
+    },
+    "_meta": {
+      "full_graph_nodes": 76875,
+      "evaluated_nodes": 25000,
+      "subgraph_sampled": true,
+      "elapsed_sec": 21.1
+    }
+  },
+  "history": {
+    "GraphCLIP": {
+      "0-shot": {
+        "mean": 97.4,
+        "std": 0.04
+      },
+      "1-shot": {
+        "mean": 97.4,
+        "std": 0.04
+      },
+      "3-shot": {
+        "mean": 97.4,
+        "std": 0.04
+      },
+      "5-shot": {
+        "mean": 97.4,
+        "std": 0.04
+      }
+    },
+    "GraphRefiner": {
+      "0-shot": {
+        "mean": 97.65,
+        "std": 0.05
+      },
+      "1-shot": {
+        "mean": 97.71,
+        "std": 0.05
+      },
+      "3-shot": {
+        "mean": 97.71,
+        "std": 0.05
+      },
+      "5-shot": {
+        "mean": 97.71,
+        "std": 0.05
+      }
+    },
+    "_meta": {
+      "full_graph_nodes": 41551,
+      "evaluated_nodes": 25000,
+      "subgraph_sampled": true,
+      "elapsed_sec": 15.0
+    }
+  }
+}

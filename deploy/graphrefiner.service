@@ -1,0 +1,16 @@
+[Unit]
+Description=GraphRefiner Cross-Domain TAG Inference Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/GraphRefiner
+EnvironmentFile=-/opt/GraphRefiner/.env
+ExecStart=/opt/GraphRefiner/.venv/bin/graphrefiner serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

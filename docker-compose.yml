@@ -1,0 +1,23 @@
+services:
+  graphrefiner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: graphrefiner-service
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+      - ./results:/app/results
+      - ./figures:/app/figures
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

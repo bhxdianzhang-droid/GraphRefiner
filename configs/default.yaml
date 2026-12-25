@@ -1,0 +1,28 @@
+encoder: checkpoints/intfloat__e5-base-v2
+complementary_encoder: checkpoints/BAAI__bge-base-en-v1.5
+max_link_nodes: 25000
+attention_percentile: 70.0
+freq_threshold: 0.01
+fusion_lambda: 0.6
+top_k: 100
+num_heads: 8
+temperature: 0.07
+enable_token_decomposition: true
+enable_adaptive_modulation: true
+enable_discriminative_reasoning: true
+enable_two_stage_retrieval: true
+enable_soft_reencode: true
+enable_subspace_debiasing: true
+subspace_rank: 3
+subspace_strength: 0.35
+enable_homophily_propagation: true
+propagation_steps: 8
+propagation_max_alpha: 0.80
+num_anchors: 180
+anchor_weight: 0.65
+seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46

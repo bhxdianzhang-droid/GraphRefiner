@@ -1,0 +1,136 @@
+{
+  "lambda_sweep": {
+    "cora": {
+      "0.0": 74.17,
+      "0.2": 74.17,
+      "0.4": 74.72,
+      "0.6": 74.54,
+      "0.8": 73.99,
+      "1.0": 73.62
+    },
+    "wikics": {
+      "0.0": 66.34,
+      "0.2": 65.7,
+      "0.4": 65.23,
+      "0.6": 64.89,
+      "0.8": 64.33,
+      "1.0": 63.43
+    },
+    "instagram": {
+      "0.0": 62.82,
+      "0.2": 63.13,
+      "0.4": 63.45,
+      "0.6": 63.47,
+      "0.8": 63.44,
+      "1.0": 63.49
+    },
+    "ele-photo": {
+      "0.0": 57.84,
+      "0.2": 60.32,
+      "0.4": 61.27,
+      "0.6": 61.63,
+      "0.8": 60.53,
+      "1.0": 58.37
+    }
+  },
+  "tau_t_sweep": {
+    "cora": {
+      "50": 74.72,
+      "60": 74.91,
+      "70": 74.54,
+      "80": 75.09,
+      "90": 74.35
+    },
+    "wikics": {
+      "50": 65.06,
+      "60": 64.84,
+      "70": 64.89,
+      "80": 64.97,
+      "90": 64.59
+    },
+    "instagram": {
+      "50": 63.46,
+      "60": 63.48,
+      "70": 63.47,
+      "80": 63.43,
+      "90": 63.38
+    },
+    "citeseer": {
+      "50": 67.19,
+      "60": 67.26,
+      "70": 67.23,
+      "80": 67.65,
+      "90": 67.5
+    }
+  },
+  "tau_f_sweep": {
+    "0.001": 67.54,
+    "0.005": 67.53,
+    "0.01": 67.53,
+    "0.05": 67.43,
+    "0.1": 67.4
+  },
+  "ablations": {
+    "cora": {
+      "Full Model": 75.65,
+      "w/o Token Decomposition": 73.25,
+      "w/o Adaptive Modulation": 72.51,
+      "w/o Discriminative Reasoning": 77.49,
+      "w/o Two-Stage Retrieval": 76.94,
+      "w/o Anchor Calibration & Propagation": 71.77
+    },
+    "wikics": {
+      "Full Model": 76.55,
+      "w/o Token Decomposition": 63.56,
+      "w/o Adaptive Modulation": 68.39,
+      "w/o Discriminative Reasoning": 75.61,
+      "w/o Two-Stage Retrieval": 76.63,
+      "w/o Anchor Calibration & Propagation": 61.81
+    },
+    "instagram": {
+      "Full Model": 64.19,
+      "w/o Token Decomposition": 63.7,
+      "w/o Adaptive Modulation": 63.88,
+      "w/o Discriminative Reasoning": 64.58,
+      "w/o Two-Stage Retrieval": 64.01,
+      "w/o Anchor Calibration & Propagation": 63.3
+    }
+  },
+  "topk_tradeoff": [
+    {
+      "top_k": 5,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.0109
+    },
+    {
+      "top_k": 20,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.0117
+    },
+    {
+      "top_k": 50,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.0277
+    },
+    {
+      "top_k": 100,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.0573
+    },
+    {
+      "top_k": 200,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.0944
+    },
+    {
+      "top_k": 300,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.1319
+    },
+    {
+      "top_k": 500,
+      "accuracy": 85.0,
+      "inference_time_sec": 0.2025
+    }
+  ]
+}
